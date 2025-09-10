@@ -1,0 +1,134 @@
+@charset "utf-8";
+/* CSS Document */
+/* Basis */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #e50914, #ff4081, #ffcc00);
+  padding: 1rem 2rem;
+  font-weight: bold;
+}
+.header nav a {
+  margin-left: 1rem;
+  color: #fff;
+  text-decoration: none;
+}
+.header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background: linear-gradient(to bottom, #000, #222);
+}
+.hero-text {
+  flex: 1;
+  margin-right: 2rem;
+}
+.hero-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Hero Card */
+.hero-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  flex: 1;
+  max-width: 300px;
+}
+.avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1rem;
+  background: linear-gradient(to top right, #9c27b0, #e91e63);
+  border-radius: 0.5rem;
+  font-size: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Sections */
+.section {
+  padding: 3rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.dark {
+  background: #1c1c1c;
+  border-radius: 0.5rem;
+}
+.goals {
+  list-style: none;
+  padding: 0;
+}
+.goals li {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+.btn-yellow {
+  background: #ffcc00;
+  color: #000;
+}
+.btn-pink {
+  background: #ff4081;
+  color: #fff;
+}
+.btn-green {
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #000;
+  color: #aaa;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+
